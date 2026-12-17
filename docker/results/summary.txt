@@ -1,0 +1,4 @@
+[summary] graspit      egad: 49 objects, 980 grasps; top-10 avg epsilon 0.554 (paper 0.75), avg interpenetration 1.73 cm^3 (paper 1.03); planning time per object 29.88 s (paper 29.88 s)
+[summary] multifin_gan egad: 49 objects, 10780 grasps; top-10 avg epsilon 0.850 (paper 0.86), avg interpenetration 2.18 cm^3 (paper 1.01); per viewpoint (110 grasps): generation 0.279 s, total incl. evaluation 16.38 s; grasps with epsilon>0: 92.5% (paper 1.28 s)
+[summary] graspit      ycb : 21 objects, 420 grasps; top-10 avg epsilon 0.479 (paper 0.75), avg interpenetration 3.87 cm^3 (paper 2.63); planning time per object 31.27 s (paper 32.79 s)
+[summary] multifin_gan ycb : 21 objects, 4620 grasps; top-10 avg epsilon 0.859 (paper 0.85), avg interpenetration 4.93 cm^3 (paper 6.88); per viewpoint (110 grasps): generation 0.279 s, total incl. evaluation 21.24 s; grasps with epsilon>0: 85.7% (paper 1.33 s)

@@ -1,0 +1,7 @@
+.git
+checkpoints
+results
+data/meshes
+data/train_data
+data/test_data
+docker/results
